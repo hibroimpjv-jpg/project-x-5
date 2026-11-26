@@ -1,0 +1,82 @@
+{
+  "title": "Ghost Core: the marketing vs. the specs",
+  "voice": {
+    "model": "tts-elevenlabs-turbo-v2-5",
+    "voice": "Brian"
+  },
+  "image_model": "flux-2-pro",
+  "scenes": [
+    {
+      "id": "01_hook",
+      "say": "This thirty-five hundred dollar box says it's the private home for your AI agents. Let's check the marketing against the specs.",
+      "kicker": "GHOST CORE",
+      "headline": "$3,499",
+      "sub": "\"A personal computer for your AI agents\"",
+      "prompt": "minimal matte black small cube computer on a dark desk, moody cinematic studio lighting, no text, no logos"
+    },
+    {
+      "id": "02_specs",
+      "say": "What's inside: one Nvidia RTX Pro 4000 with twenty-four gigabytes of video memory, a six-core Ryzen 5, sixty-four gigs of RAM, and a one terabyte SSD.",
+      "kicker": "WHAT YOU GET",
+      "headline": "24GB GPU",
+      "sub": "RTX Pro 4000 · 6-core Ryzen 5 · 64GB RAM · 1TB SSD",
+      "prompt": "close-up macro of a compact professional graphics card circuit board, dark background, blue rim light, shallow depth of field, no text, no logos"
+    },
+    {
+      "id": "03_models",
+      "say": "Claim one: run your AI at home. But twenty-four gigs of video memory tops out around thirty-billion-parameter models. The biggest open models need hundreds of gigabytes, and the best cloud models can't run locally at all.",
+      "kicker": "CLAIM #1: \"RUN YOUR AI AT HOME\"",
+      "headline": "~30B max",
+      "sub": "Top open models need hundreds of GB.\nThe best cloud models can't run locally.",
+      "prompt": "a tiny glass jar overflowing with glowing data light, too small to hold it, dark moody background, cinematic, no text"
+    },
+    {
+      "id": "04_private",
+      "say": "Claim two: super private. Running locally is private, on any computer. But the line that Ghost can't access your data is the company's own claim. I found no independent audit. Until there is one, that's marketing, not proof.",
+      "kicker": "CLAIM #2: \"SUPER PRIVATE\"",
+      "headline": "No audit found",
+      "sub": "That's the company's claim,\nnot an independent finding.",
+      "prompt": "a padlock made of frosted glass on a dark desk with a question-mark shaped shadow, dramatic lighting, cinematic, no text"
+    },
+    {
+      "id": "05_sleep",
+      "say": "Claim three: a computer that works while you sleep. Any PC you leave switched on does that. That's not a feature. That's a power cable.",
+      "kicker": "CLAIM #3: \"WORKS WHILE YOU SLEEP\"",
+      "headline": "So does any PC",
+      "sub": "Leaving a computer on isn't a feature.",
+      "prompt": "an ordinary desktop PC tower glowing softly in a dark bedroom at night, moonlight through a window, cinematic, no text, no logos"
+    },
+    {
+      "id": "06_cheaper",
+      "say": "Want bigger models for less? Mini PCs with AMD's Ryzen AI Max plus 395 and a hundred and twenty-eight gigs of unified memory have listed around two thousand dollars. That's enough memory to load seventy-billion and even hundred-and-twenty-billion-parameter models this box can't fit.",
+      "kicker": "THE CHEAPER OPTION",
+      "headline": "128GB for ~$2K",
+      "sub": "Ryzen AI Max+ 395 mini PCs\nLoad 70B-120B models a 24GB GPU can't fit",
+      "prompt": "a small silver mini PC on a clean desk with soft daylight, minimalist, product photography, no text, no logos"
+    },
+    {
+      "id": "07_tradeoff",
+      "say": "The trade-off: that memory is slower, so small models run a bit slower than on Ghost's GPU. And prices move a lot right now, so check current listings.",
+      "kicker": "TO BE FAIR",
+      "headline": "Slower memory",
+      "sub": "Small models run slower on these.\nPrices change fast: check current listings.",
+      "prompt": "a brass balance scale on a dark wooden desk, a plain unmarked matte black cube on one pan and a plain unmarked silver box on the other, cinematic lighting, absolutely no text, no labels, no logos, no branding"
+    },
+    {
+      "id": "08_verdict",
+      "say": "Bottom line: with Ghost Core you're paying for convenience, not capability. If you want the biggest models, thirty-five hundred dollars buys a box that can't run them.",
+      "kicker": "VERDICT",
+      "headline": "Convenience,\nnot capability",
+      "sub": "$3,499, and it can't run the biggest models.",
+      "prompt": "a small black cube computer under a single spotlight on an empty dark stage, dramatic, cinematic, no text, no logos"
+    }
+  ],
+  "sources": [
+    "TechCrunch, Oct 5 2026: Ghost raises $11M, $3,499 Core",
+    "The Neuron / Carly: Ghost Core specs",
+    "PC Gamer: Corsair Ryzen AI Max+ 395 128GB, $1,999.99",
+    "TechRadar: GMKtec EVO-X2 128GB, ~$1,999",
+    "Opinion and analysis. Images are AI illustrations,",
+    "not photos of Ghost's product."
+  ]
+}
